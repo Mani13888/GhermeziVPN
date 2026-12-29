@@ -1,7 +1,7 @@
 name: ghermezi_vpn
-description: GHERMEZI VPN Android starter project
+description: GHERMEZI VPN Android Client
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  sing_box: ^1.1.0
 
 dev_dependencies:
   flutter_test:
